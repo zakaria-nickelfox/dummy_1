@@ -1,0 +1,1 @@
+{"context":"MailerService","level":"error","message":"Error occurred while verifying the transporter}: getaddrinfo ENOTFOUND smtp.example.com","stack":[null],"timestamp":"2026-02-26T09:41:10.844Z"}
